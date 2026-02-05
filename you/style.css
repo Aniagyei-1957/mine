@@ -1,0 +1,64 @@
+header{
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(104, 104, 212);
+    align-items: center;
+}
+.logo{
+    margin-left: 20px;
+    font-size: 15px;
+    font-family: 'Times New Roman', Times, serif;
+    color: aqua;
+
+}
+nav ul{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+nav ul a{
+    text-decoration: none;
+    color: aqua;
+}
+span{
+    background-color: black;
+    display: none;
+    width: 20px;
+    height: 2px;
+    margin-bottom: 2px;
+}
+#my-check{
+    display: none;
+}
+@media(max-width:600px){
+    nav ul{
+        display: none;
+        flex-direction: column;
+
+    }
+    
+    span{
+        display:block;
+        
+    }
+    label {
+        display: block;
+    }
+    #my-check:checked + label + ul{
+        display: flex;
+        position: absolute;
+        right: 20px;
+        flex-direction: column;
+
+    }
+    body{
+        background-color: pink;
+    }
+    header{
+        width: auto;
+        height: 50px;
+    }
+    .logo{
+        color: black;
+    }
+}
